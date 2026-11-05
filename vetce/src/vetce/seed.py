@@ -311,6 +311,21 @@ SEED_DATA = [
         },
     ],
 },
+        {
+        "provider": {
+            "slug": "vdosri",
+            "name": "Veterinary Dentistry and Oral Surgery of Rhode Island",
+            "website": "https://veterinarydentistri.com",
+        },
+        "sources": [
+            {
+                "slug": "vdosri_manual",
+                "kind": "manual",
+                "description": "VDOSRI wet labs (manually curated from veterinarydentistri.com)",
+                "cron_expression": None,
+            },
+        ],
+    },
 ]
 
 
