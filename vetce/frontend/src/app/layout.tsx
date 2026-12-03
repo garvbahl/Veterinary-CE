@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { GoogleAnalytics } from "@next/third-parties/google";
 import "./globals.css";
 
 import Header from "@/components/Header";
@@ -21,6 +22,9 @@ export default function RootLayout({
         <Header />
         <div className="min-h-[calc(100vh-4rem)]">{children}</div>
         <Footer />
+        {process.env.NODE_ENV === "production" && (
+          <GoogleAnalytics gaId="G-FLLG9NLLMB" />
+        )}
       </body>
     </html>
   );
